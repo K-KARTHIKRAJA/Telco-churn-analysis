@@ -1,0 +1,6 @@
+1. Overall churn is 26.5% (1,869 of 7,043 customers), costing about $139,131 in monthly revenue.
+2. Month-to-month contracts churn the most (42.7%), versus 2.8% for Two year contracts.
+3. Customers in their first year (0-12 mo) churn at 47.4%, versus 9.5% after four years.
+4. Fiber optic internet users churn the most (41.9%).
+5. Electronic check users churn at 45.3%, the highest of any payment method.
+6. Senior citizens churn at 41.7% versus 23.6% for others.
